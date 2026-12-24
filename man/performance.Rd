@@ -26,7 +26,7 @@ the idle time is the time between the end and start time of consecutive activity
 
 \item{color_edges}{The color used for edges. Defaults to red4.}
 
-\item{...}{Additional arguments too FUN}
+\item{...}{Additional arguments to FUN}
 }
 \description{
 Function to create a performance map profile to be used as the type of a process map. It results in a process map describing process time.

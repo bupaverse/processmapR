@@ -17,7 +17,7 @@ custom(
 
 \item{attribute}{The name of the case attribute to visualize (should be numeric)}
 
-\item{units}{Character to be placed after values (e.g. EUR for monitary euro values)}
+\item{units}{Character to be placed after values (e.g. EUR for monetary euro values)}
 
 \item{color_scale}{Name of color scale to be used for nodes. Defaults to PuBu. See \code{Rcolorbrewer::brewer.pal.info()} for all options.}
 

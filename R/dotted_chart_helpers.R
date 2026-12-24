@@ -1,5 +1,5 @@
 
-# Utility functions for week/day caluclations
+# Utility functions for week/day calculations
 timeSinceStartOfWeek <- function(time) {
 	midnight <- trunc(time, "days")
 	weekDay <- as.integer(format(time, "%u")) - 1 # Week starts with Monday = 0

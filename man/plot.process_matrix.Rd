@@ -9,11 +9,11 @@
 \arguments{
 \item{x}{Precedence matrix}
 
-\item{...}{Additional paramters}
+\item{...}{Additional parameters}
 }
 \value{
 A ggplot object, which can be customized further, if deemed necessary.
 }
 \description{
-Visualize a precendence matrix. A generic plot function for precedences matrices.
+Visualize a precedence matrix. A generic plot function for precedence matrices.
 }

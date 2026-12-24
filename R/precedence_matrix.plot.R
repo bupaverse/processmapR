@@ -1,9 +1,9 @@
 
 #' @title Process Matrix Plot
 #'
-#' @description  Visualize a precendence matrix. A generic plot function for precedences matrices.
+#' @description  Visualize a precedence matrix. A generic plot function for precedence matrices.
 #' @param x Precedence matrix
-#' @param ... Additional paramters
+#' @param ... Additional parameters
 #' @return A ggplot object, which can be customized further, if deemed necessary.
 #' @method plot process_matrix
 
