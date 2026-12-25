@@ -6,7 +6,7 @@
 #' the idle time is the time between the end and start time of consecutive activity instances.
 #' @param color_scale Name of color scale to be used for nodes. Defaults to Reds. See `Rcolorbrewer::brewer.pal.info()` for all options.
 #' @param color_edges The color used for edges. Defaults to red4.
-#' @param ... Additional arguments too FUN
+#' @param ... Additional arguments to FUN
 #' @export performance
 
 

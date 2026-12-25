@@ -1,17 +1,17 @@
 
-#' @title Precendence Matrix
+#' @title Precedence Matrix
 #'
 #' @description
 #'
-#' Construct a precendence matrix, showing how activities are followed by each other.
+#' Construct a precedence matrix, showing how activities are followed by each other.
 #'
 #' `r lifecycle::badge("deprecated")`
-#'  This function is deprecated and replaced by the \code{\link{process_matrix}} function, which shared the same usage with \code{\link{process_map}}
+#'  This function is deprecated and replaced by the \code{\link{process_matrix}} function, which shares the same usage with \code{\link{process_map}}
 #'
 #' @param eventlog The event log object to be used
-#' @param type The type of precedence matrix, which can be absolulte, relative, relative-antecedent or relative-consequent. Absolute will return
+#' @param type The type of precedence matrix, which can be absolute, relative, relative-antecedent or relative-consequent. Absolute will return
 #' a matrix with absolute frequencies, relative will return global relative frequencies for all antecedent-consequent pairs.
-#' Relative-antecedent will return relative frequencies within each antecendent, i.e. showing the relative proportion of consequents within each antecedent.
+#' Relative-antecedent will return relative frequencies within each antecedent, i.e. showing the relative proportion of consequents within each antecedent.
 #' Relative-consequent will do the reverse.
 #'
 #' @examples
